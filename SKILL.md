@@ -156,7 +156,13 @@ description: Prototype Agent — 웹사이트·웹서비스 구축 프로젝트�
 17. **Story 정규문장 정합성 검증 루프**: 라운드 종결 직전 `stories.md` 전수 스캔. (a) 정규식 `^.+[은는] .+할 수 있다\.$` (b) **Actor 표준명 정확 일치** — 별칭 자동 정정 (c) ID 접두사 X (d) 축약·요약 X (e) 사용자 가치 표현. 위반 1건이라도 있으면 라운드 종결 차단 → 자동 정정 후 재검증
 18. **Story PRD 존재 게이트**: 라운드 종결 시 상태가 `기획대기` 이상인 Story 는 `stories/{slug}/PRD.md` 가 실재해야 함. placeholder 잔존 시 PRD 작성 모드 자동 진입
 19. **git 원격 동기화 선행**: 첫 파일 쓰기 직전 `git fetch`+`git pull --rebase`, push 직전 재차 pull 후 push. stale 로컬 기준 작업·맹목 push 금지 (§0.6)
-20. **Session Memory 라운드별 기록**: 모든 라운드 종결 직전 `01-planning/_memory/SESSION-YYYY-MM-DD-NNN.md`에 의도·판단·계획·실행·잔여 5섹션 기록
+20. **정책과 스토리 PRD 는 같이 고친다**: 결정이 `POL-####` 로 가는 건이라도 **그 화면의 주인
+    Story PRD 를 반드시 함께 고친다.** POL 은 여러 화면에 걸치는 규칙, 스토리 PRD 는 그 화면의
+    명세다 — 대체재가 아니다.
+    - 스토리 PRD 의 **「미확정」에 그 항목이 있으면 지운다** — 정해졌는데 남으면 다시 논의가 열린다
+    - 공통 규칙은 POL 을 **링크로** 가리키고, 그 화면에만 해당하는 값만 PRD 에 적는다
+    - 상세는 `references/prd-guide.md §1.0-C`
+21. **Session Memory 라운드별 기록**: 모든 라운드 종결 직전 `01-planning/_memory/SESSION-YYYY-MM-DD-NNN.md`에 의도·판단·계획·실행·잔여 5섹션 기록
 
 ## 6. 작업 종료 시
 
